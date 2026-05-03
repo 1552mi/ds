@@ -1,0 +1,10 @@
+sudo apt update
+sudo apt install openmpi-bin libopenmpi-dev
+
+gcc -fopenmp sum_openmp.c -o sum_openmp
+
+export OMP_NUM_THREADS=4
+./sum_openmp
+
+mpicc sum_mpi.c -o sum_mpi
+mpirun -np 2 ./sum_mpi

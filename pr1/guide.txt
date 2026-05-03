@@ -1,0 +1,47 @@
+ASSIGNMENT
+TITLE: Multi-threaded Client-Server Communication using Java RMI
+
+
+1. javac *.java , rmiregistry {same terminal and folder}
+3. java Server {different terminal}
+4. java Client {different terminal}
+
+
+
+## WORKING FLOW
+
+Client → calls remote method
+→ RMI Registry finds server
+→ ServerImpl executes method
+→ Result returned to Client
+
+---
+
+## MULTI-THREADING CONCEPT
+
+* RMI server can handle multiple clients
+* Each client request runs in separate thread
+* Multiple clients can connect simultaneously
+
+---
+
+## COMMON ERRORS
+
+1. Error: Connection refused
+   → Start rmiregistry first
+
+2. Error: Class not found
+   → Run javac *.java again
+
+3. Error: Port already in use
+   → Close previous rmiregistry
+
+---
+
+## IMPORTANT NOTES
+
+* All files must be in same directory
+* Run rmiregistry BEFORE server
+* Run server BEFORE client
+* Keep registry running
+

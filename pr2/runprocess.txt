@@ -1,0 +1,14 @@
+first terminal
+java -version
+sudo apt install openjdk-8-jdk
+idlj -fall Calc.idl
+javac *.java CalcApp/*.java
+
+second teminal
+tnameserv -ORBInitialPort 1050
+
+third terminal
+java Server -ORBInitialPort 1050
+
+fourth terminal
+java Client -ORBInitialPort 1050
